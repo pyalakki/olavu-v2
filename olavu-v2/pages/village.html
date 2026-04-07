@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Olavu Village — Write letters to your partner, family, and the people who will hold you through early parenthood." />
+  <title>Village — Olavu</title>
+  <link rel="stylesheet" href="../css/shared.css" />
+  <link rel="stylesheet" href="../css/village.css" />
+</head>
+<body>
+
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <a href="../index.html" class="nav-brand">
+    <span class="wordmark">Olavu</span>
+    <span class="script">ಒಲವು</span>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="journey.html">Journey</a></li>
+    <li><a href="library.html">Library</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="village.html" class="active">Village</a></li>
+    <li><a href="journey.html" class="nav-cta">Begin</a></li>
+  </ul>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="journey.html">Journey</a>
+  <a href="library.html">Library</a>
+  <a href="resources.html">Resources</a>
+  <a href="village.html" class="active">Village</a>
+  <a href="journey.html" class="drawer-cta">Begin Your Journey</a>
+</div>
+
+<div class="page-content">
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <p class="page-hero-label">The Village</p>
+      <h1>Asking for help is a skill.</h1>
+      <p class="subtitle">And like all skills, it can be practiced before you desperately need it.</p>
+      <p class="desc">
+        Write to the people who will hold you through this — your partner, your family,
+        your friends, yourself. Say what has been hard to say out loud. Send it, or just write it.
+        Both are valuable.
+      </p>
+    </div>
+  </div>
+
+  <!-- WHY THE VILLAGE MATTERS -->
+  <section class="village-why">
+    <div class="section-inner-narrow">
+      <div class="village-insight-grid">
+        <div class="village-insight">
+          <div class="insight-num">1 in 5</div>
+          <p>new parents experience a perinatal mood or anxiety disorder — and inadequate social support is one of the strongest risk factors.</p>
+        </div>
+        <div class="village-insight">
+          <div class="insight-num">2.76×</div>
+          <p>more likely to develop postpartum depression when social support is low, compared to those with high support.</p>
+        </div>
+        <div class="village-insight">
+          <div class="insight-num">The gap</div>
+          <p>between available support and received support is usually not about willingness — it is about what was never directly asked for.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LETTER COMPOSER -->
+  <section class="village-composer-section">
+    <div class="section-inner">
+
+      <div class="village-intro-block">
+        <blockquote class="village-quote">
+          "What I need most right now, and haven't asked for, is —"
+        </blockquote>
+        <p>Write what needs to be said. Send it directly, or keep it for yourself. Either way, naming it matters.</p>
+      </div>
+
+      <div class="composer-layout">
+
+        <!-- Tabs for letter type -->
+        <div class="letter-tabs" role="tablist" aria-label="Letter type">
+          <button class="letter-tab active" role="tab" aria-selected="true" onclick="setTab('village', this)">To my village</button>
+          <button class="letter-tab" role="tab" aria-selected="false" onclick="setTab('self', this)">To my future self</button>
+          <button class="letter-tab" role="tab" aria-selected="false" onclick="setTab('baby', this)">To my baby</button>
+        </div>
+
+        <!-- VILLAGE LETTER -->
+        <div class="letter-panel" id="panel-village">
+          <div class="letter-composer">
+            <div class="composer-field">
+              <label for="letter-to">This letter is for…</label>
+              <select id="letter-to">
+                <option value="">Select a recipient</option>
+                <option>My partner</option>
+                <option>My mother</option>
+                <option>My father</option>
+                <option>My in-laws</option>
+                <option>A close friend</option>
+                <option>My whole village (a group letter)</option>
+                <option>Someone I haven't told everything yet</option>
+                <option>No one in particular — just myself</option>
+              </select>
+            </div>
+
+            <div class="village-prompts">
+              <p class="prompts-label">Not sure where to begin?</p>
+              <div class="prompt-chips" role="group" aria-label="Starter prompts">
+                <button class="prompt-chip" onclick="insertPromptToVillage('What I need most right now, and haven\'t asked for, is…')">What I need most</button>
+                <button class="prompt-chip" onclick="insertPromptToVillage('Here is how you can actually help me in the weeks after the baby arrives…')">Practical help</button>
+                <button class="prompt-chip" onclick="insertPromptToVillage('What I want you to know about who I am becoming…')">Who I'm becoming</button>
+                <button class="prompt-chip" onclick="insertPromptToVillage('I have been struggling with something I haven\'t said out loud yet…')">Hard truth</button>
+                <button class="prompt-chip" onclick="insertPromptToVillage('Something I\'ve been afraid to ask you for…')">What I'm afraid to ask</button>
+                <button class="prompt-chip" onclick="insertPromptToVillage('Thank you for…')">Gratitude</button>
+              </div>
+            </div>
+
+            <div class="composer-field">
+              <label for="village-body">Your letter</label>
+              <textarea id="village-body" class="reflection-area letter-textarea" placeholder="Dear …
+
+Write what needs to be said." oninput="updateWordCountEl('village-body', 'village-count')"></textarea>
+            </div>
+
+            <div class="composer-footer">
+              <button class="btn-primary" onclick="sendVillageLetterFrom('village-body', 'letter-to', 'village-modal-email', 'village-modal-cc')">✉ Send this letter</button>
+              <button class="btn-ghost" onclick="downloadLetterFrom('village-body', 'Village Letter')">↓ Download</button>
+              <span class="char-count" id="village-count" aria-live="polite">0 words</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- FUTURE SELF LETTER -->
+        <div class="letter-panel hidden" id="panel-self">
+          <div class="letter-composer">
+            <p class="panel-desc">Write to the parent you will be on the other side — from who you are right now, at this threshold. What do you most want them to know about this moment?</p>
+
+            <div class="village-prompts">
+              <p class="prompts-label">Start here if you need it:</p>
+              <div class="prompt-chips" role="group" aria-label="Starter prompts">
+                <button class="prompt-chip" onclick="insertPromptToSelf('Right now, I am feeling…')">Right now I feel</button>
+                <button class="prompt-chip" onclick="insertPromptToSelf('What I most want you to remember about this version of me is…')">What to remember</button>
+                <button class="prompt-chip" onclick="insertPromptToSelf('What I am most afraid of is…')">My fears</button>
+                <button class="prompt-chip" onclick="insertPromptToSelf('What I hope most for you is…')">My hopes</button>
+                <button class="prompt-chip" onclick="insertPromptToSelf('What I want you to know about who I was before all this…')">Before all this</button>
+              </div>
+            </div>
+
+            <div class="composer-field">
+              <label for="self-body">Your letter to future you</label>
+              <textarea id="self-body" class="reflection-area letter-textarea" placeholder="Dear future me,
+
+I am writing this at…" oninput="updateWordCountEl('self-body', 'self-count')"></textarea>
+            </div>
+
+            <div class="composer-footer">
+              <button class="btn-primary" onclick="emailLetterFrom('self-body', 'Letter to Future Self')">✉ Email to myself</button>
+              <button class="btn-ghost" onclick="downloadLetterFrom('self-body', 'Letter to Future Self')">↓ Download</button>
+              <span class="char-count" id="self-count" aria-live="polite">0 words</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- BABY LETTER -->
+        <div class="letter-panel hidden" id="panel-baby">
+          <div class="letter-composer">
+            <p class="panel-desc">Write to your child — before they are here, or after. From the parent you are in this exact moment. One day, if you choose, this may be something they can read.</p>
+
+            <div class="village-prompts">
+              <p class="prompts-label">Start here if you need it:</p>
+              <div class="prompt-chips" role="group" aria-label="Starter prompts">
+                <button class="prompt-chip" onclick="insertPromptToBaby('Before you arrived, I used to wonder…')">Before you arrived</button>
+                <button class="prompt-chip" onclick="insertPromptToBaby('What I hope most for you is…')">My hopes for you</button>
+                <button class="prompt-chip" onclick="insertPromptToBaby('What I want you to know about the world you were born into…')">The world you entered</button>
+                <button class="prompt-chip" onclick="insertPromptToBaby('What I hope you will always know, even when I don\'t say it well…')">What I hope you know</button>
+                <button class="prompt-chip" onclick="insertPromptToBaby('I love you in a way that surprised me. Here is what that feels like…')">This love</button>
+              </div>
+            </div>
+
+            <div class="composer-field">
+              <label for="baby-body">Your letter to your child</label>
+              <textarea id="baby-body" class="reflection-area letter-textarea" placeholder="Dear one,
+
+I am writing this on…" style="min-height:200px;" oninput="updateWordCountEl('baby-body', 'baby-count')"></textarea>
+            </div>
+
+            <div class="composer-footer">
+              <button class="btn-primary" onclick="emailLetterFrom('baby-body', 'Letter to My Baby')">✉ Email to myself</button>
+              <button class="btn-ghost" onclick="downloadLetterFrom('baby-body', 'Letter to My Baby')">↓ Download</button>
+              <span class="char-count" id="baby-count" aria-live="polite">0 words</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end composer-layout -->
+
+      <!-- Village guidance -->
+      <div class="village-guidance">
+        <h3>What makes asking easier</h3>
+        <div class="guidance-grid">
+          <div class="guidance-item">
+            <div class="guidance-icon" aria-hidden="true">→</div>
+            <div>
+              <strong>Be specific.</strong>
+              <p>"Could you bring dinner on Thursday?" works. "Let me know if you need anything" does not — it puts the work back on the person who is already overwhelmed.</p>
+            </div>
+          </div>
+          <div class="guidance-item">
+            <div class="guidance-icon" aria-hidden="true">→</div>
+            <div>
+              <strong>Name the time window.</strong>
+              <p>Support that feels available in theory often disappears by week three. Asking specifically for help in a defined window — "the first two weeks at home" — gives people something concrete to commit to.</p>
+            </div>
+          </div>
+          <div class="guidance-item">
+            <div class="guidance-icon" aria-hidden="true">→</div>
+            <div>
+              <strong>Practice receiving.</strong>
+              <p>Accepting help without deflecting ("oh, it's fine, you don't have to") is a skill. It communicates that the offer is genuinely wanted. You are allowed to need things.</p>
+            </div>
+          </div>
+          <div class="guidance-item">
+            <div class="guidance-icon" aria-hidden="true">→</div>
+            <div>
+              <strong>Set the expectation in advance.</strong>
+              <p>The best time to communicate what you'll need is before you need it — when you still have the bandwidth to be clear and kind. That's what the letters above are for.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <p class="footer-brand">Olavu</p>
+  <p class="footer-script">ಒಲವು — Love. Affection. Deep fondness.</p>
+  <nav aria-label="Footer navigation">
+    <ul class="footer-nav">
+      <li><a href="journey.html">Journey</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="village.html">Village</a></li>
+    </ul>
+  </nav>
+  <p class="footer-disclaimer">
+    Olavu is a wellness and educational companion. It does not provide medical advice or assess clinical risk.
+    Always consult your personal medical care team for any health concerns.
+    Crisis support: PSI Helpline 1-800-944-4773 · 988 Suicide &amp; Crisis Lifeline.
+  </p>
+</footer>
+
+<!-- Village email modal -->
+<div class="modal-overlay" id="village-email-modal-main" role="dialog" aria-modal="true" aria-label="Send letter by email">
+  <div class="modal">
+    <h3>Send your letter</h3>
+    <p>Enter the email address you'd like to send this letter to. It will open in your email client.</p>
+    <input type="email" id="village-main-to" placeholder="recipient@email.com" autocomplete="email" />
+    <input type="email" id="village-main-cc" placeholder="CC yourself (optional)" autocomplete="email" />
+    <div class="modal-actions">
+      <button class="btn-cancel" onclick="document.getElementById('village-email-modal-main').classList.remove('open')">Cancel</button>
+      <button class="btn-primary" onclick="doSendVillageLetter()">Send letter</button>
+    </div>
+  </div>
+</div>
+
+<!-- Email-to-self modal -->
+<div class="modal-overlay" id="self-email-modal" role="dialog" aria-modal="true" aria-label="Email letter to yourself">
+  <div class="modal">
+    <h3>Email this letter to yourself</h3>
+    <p>Your letter will open in your email client. It is never stored by Olavu.</p>
+    <input type="email" id="self-email-input" placeholder="your@email.com" autocomplete="email" />
+    <div class="modal-actions">
+      <button class="btn-cancel" onclick="document.getElementById('self-email-modal').classList.remove('open')">Cancel</button>
+      <button class="btn-primary" onclick="doSelfEmail()">Send</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../js/shared.js"></script>
+<script>
+  // Tab switching
+  function setTab(tab, btn) {
+    document.querySelectorAll('.letter-tab').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+    document.querySelectorAll('.letter-panel').forEach(p => p.classList.add('hidden'));
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected', 'true');
+    document.getElementById('panel-' + tab).classList.remove('hidden');
+  }
+
+  // Word count per textarea
+  function updateWordCountEl(taId, countId) {
+    const ta = document.getElementById(taId);
+    const ct = document.getElementById(countId);
+    if (!ta || !ct) return;
+    const words = ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0;
+    ct.textContent = words + (words === 1 ? ' word' : ' words');
+  }
+
+  // Insert prompts
+  function insertPromptTo(taId, text) {
+    const ta = document.getElementById(taId);
+    if (!ta) return;
+    ta.value = ta.value ? ta.value + '\n\n' + text : text;
+    ta.focus();
+    ta.dispatchEvent(new Event('input'));
+  }
+  function insertPromptToVillage(t) { insertPromptTo('village-body', t); }
+  function insertPromptToSelf(t)    { insertPromptTo('self-body', t); }
+  function insertPromptToBaby(t)    { insertPromptTo('baby-body', t); }
+
+  // Download a letter
+  function downloadLetterFrom(taId, name) {
+    const ta = document.getElementById(taId);
+    if (!ta || !ta.value.trim()) { showToast('Nothing to download yet.'); return; }
+    const blob = new Blob([ta.value.trim()], { type: 'text/plain' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'olavu-' + name.toLowerCase().replace(/\s+/g, '-') + '.txt';
+    a.click();
+    URL.revokeObjectURL(a.href);
+    showToast('Letter downloaded.');
+  }
+
+  // Village send flow
+  let _villageBodyId = null;
+  function sendVillageLetterFrom(taId) {
+    const ta = document.getElementById(taId);
+    if (!ta || !ta.value.trim()) { showToast('Write your letter first.'); return; }
+    _villageBodyId = taId;
+    document.getElementById('village-email-modal-main').classList.add('open');
+    setTimeout(() => document.getElementById('village-main-to').focus(), 50);
+  }
+  function doSendVillageLetter() {
+    const to = document.getElementById('village-main-to').value.trim();
+    const cc = document.getElementById('village-main-cc').value.trim();
+    const ta = document.getElementById(_villageBodyId);
+    const recipientEl = document.getElementById('letter-to');
+    if (!to || !to.includes('@')) { showToast('Please enter a valid recipient email.'); return; }
+    const text = ta ? ta.value.trim() : '';
+    const recipient = recipientEl ? recipientEl.value : '';
+    const subject = encodeURIComponent('A letter — from Olavu' + (recipient ? ` — ${recipient}` : ''));
+    const ccParam = cc ? `&cc=${encodeURIComponent(cc)}` : '';
+    window.location.href = `mailto:${encodeURIComponent(to)}?subject=${subject}${ccParam}&body=${encodeURIComponent(text)}`;
+    document.getElementById('village-email-modal-main').classList.remove('open');
+    showToast('✓ Opening your email client…');
+  }
+
+  // Self email flow
+  let _selfEmailTaId = null, _selfEmailName = null;
+  function emailLetterFrom(taId, name) {
+    const ta = document.getElementById(taId);
+    if (!ta || !ta.value.trim()) { showToast('Write your letter first.'); return; }
+    _selfEmailTaId = taId; _selfEmailName = name;
+    document.getElementById('self-email-modal').classList.add('open');
+    setTimeout(() => document.getElementById('self-email-input').focus(), 50);
+  }
+  function doSelfEmail() {
+    const email = document.getElementById('self-email-input').value.trim();
+    if (!email || !email.includes('@')) { showToast('Please enter a valid email address.'); return; }
+    const ta = document.getElementById(_selfEmailTaId);
+    const text = ta ? ta.value.trim() : '';
+    const subject = encodeURIComponent('My Olavu Letter — ' + (_selfEmailName || 'To Future Me'));
+    window.location.href = `mailto:${encodeURIComponent(email)}?subject=${subject}&body=${encodeURIComponent(text)}`;
+    document.getElementById('self-email-modal').classList.remove('open');
+    showToast('✓ Opening your email client…');
+  }
+
+  // Close modals on overlay click
+  ['village-email-modal-main','self-email-modal'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener('click', e => { if (e.target === el) el.classList.remove('open'); });
+  });
+</script>
+</body>
+</html>

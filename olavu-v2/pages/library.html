@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Olavu Library — Evidence-based articles on matrescence, perinatal mental health, infant feeding, and more." />
+  <title>Library — Olavu</title>
+  <link rel="stylesheet" href="../css/shared.css" />
+  <link rel="stylesheet" href="../css/library.css" />
+</head>
+<body>
+
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <a href="../index.html" class="nav-brand">
+    <span class="wordmark">Olavu</span>
+    <span class="script">ಒಲವು</span>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="journey.html">Journey</a></li>
+    <li><a href="library.html" class="active">Library</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="village.html">Village</a></li>
+    <li><a href="journey.html" class="nav-cta">Begin</a></li>
+  </ul>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="journey.html">Journey</a>
+  <a href="library.html" class="active">Library</a>
+  <a href="resources.html">Resources</a>
+  <a href="village.html">Village</a>
+  <a href="journey.html" class="drawer-cta">Begin Your Journey</a>
+</div>
+
+<div class="page-content">
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <p class="page-hero-label">The Library</p>
+      <h1>Evidence, translated.</h1>
+      <p class="subtitle">Research that belongs in every new parent's hands — not just in journals.</p>
+      <p class="desc">
+        The gap between what the research shows and what reaches new parents is wide.
+        Olavu's library is built to close it — in plain language, with warmth, without condescension.
+      </p>
+    </div>
+  </div>
+
+  <section class="library-section">
+    <div class="section-inner">
+
+      <!-- Filter bar -->
+      <div class="filter-bar" role="navigation" aria-label="Filter by topic">
+        <button class="filter-btn active" onclick="filterLibrary('all', this)">All</button>
+        <button class="filter-btn" onclick="filterLibrary('identity', this)">Identity</button>
+        <button class="filter-btn" onclick="filterLibrary('mental-health', this)">Mental Health</button>
+        <button class="filter-btn" onclick="filterLibrary('feeding', this)">Feeding</button>
+        <button class="filter-btn" onclick="filterLibrary('village', this)">Village</button>
+        <button class="filter-btn" onclick="filterLibrary('body', this)">Body & Brain</button>
+        <button class="filter-btn" onclick="filterLibrary('myths', this)">Myths</button>
+      </div>
+
+      <div class="library-grid" id="library-grid">
+
+        <!-- MATRESCENCE -->
+        <article class="library-card" data-category="identity">
+          <div class="library-card-inner">
+            <div class="library-cat-tag">
+              <span class="tag tag-identity">Identity</span>
+            </div>
+            <h2>What is matrescence — and why does it matter?</h2>
+            <p class="library-preview">The identity transformation of becoming a parent is as significant as adolescence. Science now confirms what parents have always felt: something profound is happening inside you.</p>
+            <button class="library-expand-btn" onclick="toggleLibrary('lib-matrescence', this)" aria-expanded="false">
+              Read more <span aria-hidden="true">▼</span>
+            </button>
+            <div class="library-body" id="lib-matrescence">
+              <p>In 1973, anthropologist Dana Raphael coined the term <em>matrescence</em> — the developmental passage of becoming a mother — drawing an explicit parallel to adolescence. Both involve profound hormonal changes, identity restructuring, and a shift in one's role in the world. Both are universally experienced and almost never named as the transformation they are.</p>
+              <p>For decades, this framework remained largely academic. In 2018, reproductive psychiatrist Dr. Alexandra Sacks brought it into mainstream conversation, arguing that the disorientation, grief, ambivalence, and identity disruption that many new parents experience are not signs of pathology — they are signs of a normal developmental passage.</p>
+              <h4>What the neuroscience confirms</h4>
+              <p>Recent neuroimaging research has documented what was previously only intuited: pregnancy initiates significant structural reorganization of the brain. A landmark 2024 study in <em>Nature Neuroscience</em> followed one mother from preconception through two years postpartum, finding widespread decreases in gray matter volume and cortical thickness throughout pregnancy. A 2025 study of over 100 first-time mothers found that 94% of total gray matter volume undergoes change — with greater recovery correlating with stronger maternal-infant bonding.</p>
+              <p>These are not signs of cognitive decline. They are signs of the brain pruning and reorganizing specifically for the social demands of caregiving — fine-tuning circuits related to empathy, threat detection, and attunement. You are not losing your mind. You are building a new one.</p>
+              <h4>Why naming it matters</h4>
+              <p>When there is no framework for what is happening, distress is experienced in isolation — as personal failure, as evidence of being the wrong kind of person for parenthood. When matrescence is named, the same experience becomes a recognizable passage. Grief for the former self is not ingratitude. Ambivalence is not failure to love. Disorientation is not pathology. It is development.</p>
+              <div class="library-note">
+                Matrescence happens regardless of how parenthood arrives — through birth, adoption, surrogacy, or any other path. It is the identity transformation, not the biological event, that defines it. Patrescence — the equivalent passage for non-birthing parents — is increasingly documented as well.
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PMAD -->
+        <article class="library-card" data-category="mental-health">
+          <div class="library-card-inner">
+            <div class="library-cat-tag">
+              <span class="tag tag-resilience">Mental Health</span>
+            </div>
+            <h2>PMADs — what they are, what they aren't, and what to do</h2>
+            <p class="library-preview">Perinatal mood and anxiety disorders affect 1 in 5 new parents. They rarely look the way people expect. And they are treatable.</p>
+            <button class="library-expand-btn" onclick="toggleLibrary('lib-pmad', this)" aria-expanded="false">
+              Read more <span aria-hidden="true">▼</span>
+            </button>
+            <div class="library-body" id="lib-pmad">
+              <p>Perinatal mood and anxiety disorders (PMADs) are the most common complication of pregnancy and the postpartum period — affecting approximately 1 in 5 birthing parents and 1 in 10 non-birthing partners. PMAD diagnoses among privately insured people in the United States increased by 93.3% from 2008 to 2020, suggesting genuine worsening of morbidity, not simply better detection.</p>
+              <h4>What PMADs can look like</h4>
+              <p>The image most people carry of postpartum depression — a parent who cannot get out of bed, who cannot feel love for their baby — captures only a small portion of how PMADs actually present. They are far more heterogeneous:</p>
+              <ul>
+                <li><strong>Irritability and rage</strong> — more common than sadness in some presentations, often unrecognized as PMAD</li>
+                <li><strong>Intrusive thoughts</strong> — unwanted, distressing images or fears, often about harm to the baby; these are ego-dystonic (horrifying to the parent) and do not predict behavior</li>
+                <li><strong>Anxiety and hypervigilance</strong> — inability to stop worrying, compulsive checking, feeling that something terrible is about to happen</li>
+                <li><strong>Emotional numbness</strong> — feeling disconnected from the baby or from oneself</li>
+                <li><strong>OCD-like symptoms</strong> — repetitive behaviors aimed at preventing feared harm</li>
+                <li><strong>PTSD</strong> — following a traumatic birth experience, can emerge in the weeks that follow</li>
+              </ul>
+              <h4>What distinguishes PMADs from ordinary hard</h4>
+              <p>Early parenthood is hard for almost everyone. The line between ordinary hard and a PMAD is not drawn by the intensity of the feeling but by its persistence, its interference with daily functioning, and its departure from the parent's sense of themselves. If something feels like more than the expected fog — if it has been going on for more than two weeks, if it is worsening rather than fluctuating, if it is interfering with your ability to function or care for yourself — that is worth naming to your care team.</p>
+              <h4>What to do</h4>
+              <p>PMADs are highly treatable with therapy (particularly CBT and IPT), medication, and peer support. The most important thing is not to wait until it feels like a crisis. Your care team, your OB, your midwife, your primary care physician, and your pediatrician are all appropriate first contacts. You can also reach the Postpartum Support International helpline at 1-800-944-4773.</p>
+              <div class="library-note">
+                If you are experiencing thoughts of harming yourself or your baby, please reach out immediately — to your care team, to the 988 Suicide &amp; Crisis Lifeline, or to PSI. These thoughts are symptoms of illness, not evidence of what you are or what you will do. Help is available.
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- RESPONSIVE FEEDING -->
+        <article class="library-card" data-category="feeding">
+          <div class="library-card-inner">
+            <div class="library-cat-tag">
+              <span class="tag tag-body">Feeding</span>
+            </div>
+            <h2>Responsive feeding — what the evidence actually says</h2>
+            <p class="library-preview">Babies are not broken if they feed frequently, wake often, or want to be held constantly. The research is clear — and very different from what the apps tell you.</p>
+            <button class="library-expand-btn" onclick="toggleLibrary('lib-feeding', this)" aria-expanded="false">
+              Read more <span aria-hidden="true">▼</span>
+            </button>
+            <div class="library-body" id="lib-feeding">
+              <p>Responsive feeding — feeding an infant in response to hunger and satiation cues rather than on a fixed schedule — is supported by robust evidence across breastfeeding outcomes, infant growth, and secure attachment. It is also directly at odds with the dominant paradigm of infant tracking apps, parenting manuals, and advice from well-meaning relatives who want the baby on a "schedule."</p>
+              <h4>What normal newborn feeding looks like</h4>
+              <p>Newborns have stomachs the size of a marble at birth, expanding to a cherry by day 3 and a walnut by week 2. Human milk is rapidly digested — more rapidly than formula. Breastfed babies feeding every 1–3 hours, including through the night, are doing exactly what their biology requires. This is not a problem to be solved. It is the normal architecture of early infant feeding.</p>
+              <h4>What the tracking apps don't tell you</h4>
+              <p>A qualitative study of infant feeding tracker app users found that while some mothers experienced improved confidence, others reported that the complexity of app data caused anxiety, and over-reliance on the app detracted from developing personal caregiving intuition. A 2025 meta-analysis of perinatal mobile applications found little to no effect on parent-to-infant bonding — with certainty of evidence rated as low.</p>
+              <p>The screen trained you to look at data. The baby trained you to look at them. These are different skills, and one of them is more important.</p>
+              <h4>Supply, demand, and the myth of "not enough milk"</h4>
+              <p>Perceived insufficient milk supply is the most commonly cited reason for early breastfeeding cessation — and it is often a misperception generated by tracking. Milk supply is governed by demand: the more the baby feeds, the more milk is produced. A baby who feeds frequently is building supply, not depleting it. Signs that milk supply is genuinely insufficient are specific and clinical — your IBCLC, breastfeeding medicine physician, or care team can assess them accurately.</p>
+              <div class="library-note">
+                All feeding decisions deserve respect. Whether you breastfeed, formula feed, or combine both — the goal is a fed baby and a parent who is supported. If feeding is difficult, please reach out to a Certified Lactation Consultant (CLC) or International Board Certified Lactation Consultant (IBCLC) rather than stopping without support.
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SOCIAL SUPPORT -->
+        <article class="library-card" data-category="village">
+          <div class="library-card-inner">
+            <div class="library-cat-tag">
+              <span class="tag tag-village">Village</span>
+            </div>
+            <h2>Social support is a health determinant — not a luxury</h2>
+            <p class="library-preview">The erosion of community support structures in modern life has created a public health problem. Here is what the evidence says about building the village — and why asking for help is a skill, not a personality trait.</p>
+            <button class="library-expand-btn" onclick="toggleLibrary('lib-village', this)" aria-expanded="false">
+              Read more <span aria-hidden="true">▼</span>
+            </button>
+            <div class="library-body" id="lib-village">
+              <p>Social isolation in the perinatal period is an independent risk factor for postpartum depression, poor infant outcomes, and relationship dissolution. A 2022 Scientific Reports study of 1,654 postpartum women found that those with moderate or low social support were 1.78 and 2.76 times more likely to develop postpartum depression, respectively. Social support is not a nice-to-have. It is a health variable.</p>
+              <h4>Why the village erodes</h4>
+              <p>Intergenerational community structures — the extended family networks, neighborhood connections, and communal caregiving that historically surrounded new parents — have been significantly disrupted by geographic mobility, individualism, and the privatization of family life. Many parents enter the postpartum period with a smaller, more dispersed, and less practiced support network than any previous generation in human history. This is not a personal failure. It is a structural condition.</p>
+              <h4>Asking for help is a learnable skill</h4>
+              <p>Research on help-seeking behavior consistently shows that people dramatically underestimate others' willingness to help, and overestimate the social cost of asking. The act of asking — directly, specifically, for a named thing — is more effective than vague openness to support. "Could you bring dinner on Thursday?" works. "Let me know if you need anything" does not.</p>
+              <h4>The types of support that matter most</h4>
+              <p>Studies distinguish between emotional support (feeling heard, validated, connected), practical support (meals, childcare, household tasks), and informational support (guidance, knowledge). In the postpartum period, practical and emotional support are equally important — and emotional support specifically predicts against postpartum depression even when practical support is low.</p>
+              <div class="library-note">
+                The Village section of Olavu has structured letter-writing tools designed to help you communicate specific needs to your partner, family, and friends — before the sleep deprivation makes that communication harder.
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- BRAIN SCIENCE -->
+        <article class="library-card" data-category="body">
+          <div class="library-card-inner">
+            <div class="library-cat-tag">
+              <span class="tag tag-body">Body &amp; Brain</span>
+            </div>
+            <h2>The pregnant and postpartum brain — what is actually happening</h2>
+            <p class="library-preview">Pregnancy restructures the brain. The changes are significant, measurable, and purposeful. Here is what the neuroscience actually shows.</p>
+            <button class="library-expand-btn" onclick="toggleLibrary('lib-brain', this)" aria-expanded="false">
+              Read more <span aria-hidden="true">▼</span>
+            </button>
+            <div class="library-body" id="lib-brain">
+              <p>For decades, the experience of cognitive change during pregnancy — often called "pregnancy brain" — was dismissed as anecdote or attributed to sleep disruption. The neuroimaging research of the last decade has changed that. Pregnancy initiates a profound and purposeful reorganization of the maternal brain.</p>
+              <h4>What changes</h4>
+              <p>A 2024 precision imaging study in <em>Nature Neuroscience</em> followed one mother's brain from before conception through two years postpartum with 26 MRI scans. Total gray matter volume decreased throughout pregnancy across most of the cerebral cortex, then partially rebounded after birth. A 2025 study of over 100 first-time mothers found changes in 94% of total gray matter volume, particularly in regions linked to social cognition — with the magnitude of recovery correlating with maternal-infant bonding quality.</p>
+              <h4>What these changes are for</h4>
+              <p>The reorganization of gray matter is not random. It appears to target regions involved in social cognition, empathy, threat detection, and attunement — precisely the capacities required for responsive caregiving. This is the brain optimizing for the relationship with the infant. The same process that may feel like "losing your mind" is, at a neurological level, the mind being rebuilt for a new function.</p>
+              <h4>The changes persist</h4>
+              <p>Earlier research published in <em>Nature Neuroscience</em> found that pregnancy-related brain changes were still measurable two years postpartum. The maternal brain is not simply returning to its pre-pregnancy state. It is a different brain — shaped by the passage of matrescence.</p>
+              <div class="library-note">
+                These changes are observed in birthing parents. Research on brain changes in non-birthing partners during the perinatal period is emerging — early evidence suggests that caregiving involvement, regardless of biological birth, also produces neurological changes relevant to attunement and bonding.
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLEEP MYTHS -->
+        <article class="library-card" data-category="myths">
+          <div class="library-card-inner">
+            <div class="library-cat-tag">
+              <span class="tag tag-values">Myths</span>
+            </div>
+            <h2>Five things you've been told about newborns that aren't true</h2>
+            <p class="library-preview">The marketing of early parenthood is built on manufactured problems. Here is what the evidence actually shows about sleep, schedules, independence, and normal infant behavior.</p>
+            <button class="library-expand-btn" onclick="toggleLibrary('lib-myths', this)" aria-expanded="false">
+              Read more <span aria-hidden="true">▼</span>
+            </button>
+            <div class="library-body" id="lib-myths">
+              <h4>1. "Sleeping through the night" is a developmental milestone</h4>
+              <p>It is not. Sleeping through the night — defined as a 5–6 hour stretch — is a cultural expectation, not a developmental norm. Newborns wake frequently because their nervous systems require it, their stomachs are small, and human milk is designed to be digested rapidly. A baby who wakes at night is functioning exactly as designed. A parent who is struggling with that is struggling with an objective difficulty — not a failure to train their baby correctly.</p>
+              <h4>2. Picking up a crying baby "spoils" them</h4>
+              <p>Attachment research does not support this. Responsive caregiving — attending to a baby's signals promptly and consistently — builds, not undermines, the security that eventually allows a child to tolerate separation. Secure attachment requires the repeated experience of needing something and having that need met. You cannot spoil an infant with responsiveness.</p>
+              <h4>3. Babies should feed every 3 hours</h4>
+              <p>This schedule originated in hospital postpartum care designed for convenience, not infant biology. Breastfed newborns typically feed 8–12 times per 24 hours, often in clusters, not in evenly spaced intervals. Demand feeding — feeding in response to cues — is supported by evidence for both milk supply and infant growth. Watching the baby, not the clock, is the evidence-based approach.</p>
+              <h4>4. Babies need a lot of equipment and products</h4>
+              <p>The new parent product market is designed to monetize uncertainty. The research on infant development consistently points to the same conclusion: the primary need of a newborn is a consistent, attuned, responsive caregiver. Babywearing — carrying the infant close to the body — is supported by evidence for attachment, feeding, and infant nervous system regulation. A caregiver's arms are more evidence-based than most products on the market.</p>
+              <h4>5. Formula-feeding is easier</h4>
+              <p>Formula feeding has advantages — flexibility, partner sharing of feeding, measurable volume — but "easier" depends on individual circumstances and is not universal. Breastfeeding, when supported adequately and proceeding without complications, does not require equipment preparation, temperature checking, or night feeds involving leaving the bed. Both feeding methods involve real effort and real tradeoffs. What matters is that the parent has access to honest information and genuine support for their choice.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- RACIAL DISPARITIES -->
+        <article class="library-card" data-category="mental-health">
+          <div class="library-card-inner">
+            <div class="library-cat-tag">
+              <span class="tag tag-clinical">Equity</span>
+            </div>
+            <h2>Perinatal care disparities — what every parent should know</h2>
+            <p class="library-preview">The United States has the highest maternal mortality rate in the developed world, with stark racial disparities. Understanding this landscape helps parents advocate for themselves.</p>
+            <button class="library-expand-btn" onclick="toggleLibrary('lib-equity', this)" aria-expanded="false">
+              Read more <span aria-hidden="true">▼</span>
+            </button>
+            <div class="library-body" id="lib-equity">
+              <p>In 2024, Black women in the United States experienced a maternal mortality rate of 44.8 deaths per 100,000 live births — more than three times the rate of 14.2 for White women (CDC, 2026). This disparity has persisted for over a century and holds even after controlling for income, education, and insurance status, pointing to structural racism and medical mistrust as independent risk factors.</p>
+              <h4>The role of discrimination</h4>
+              <p>A recent analysis found that discrimination contributed to 30% of pregnancy-related deaths in 2020. Black and Hispanic women report the highest rates of mistreatment during perinatal care — including being ignored, shouted at, or having requests refused. These are not outlier experiences. They are documented, widespread, and have measurable health consequences.</p>
+              <h4>Medical mistrust is rational</h4>
+              <p>For communities with histories of medical exploitation, experimentation, and systemic bias, skepticism of the healthcare system is not irrational — it is a reasonable response to historical and ongoing evidence. Olavu acknowledges this without judgment. Whatever your relationship to the medical system, this space is for you.</p>
+              <h4>Advocating for yourself in perinatal care</h4>
+              <p>Research on birth experience consistently shows that feeling heard and respected during perinatal care matters more to long-term satisfaction than any specific outcome. Practical strategies include: bringing a trusted support person to appointments, asking providers to explain their reasoning, naming concerns explicitly rather than waiting to be asked, and seeking a second opinion when something doesn't feel right. You have the right to advocate for yourself. You have the right to be heard.</p>
+              <div class="library-note">
+                If you have experienced mistreatment during perinatal care, you are not alone. The National Birth Equity Collaborative and Black Mamas Matter Alliance offer resources and community for parents navigating these systems.
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- end library-grid -->
+    </div>
+  </section>
+
+</div>
+
+<footer class="footer" role="contentinfo">
+  <p class="footer-brand">Olavu</p>
+  <p class="footer-script">ಒಲವು — Love. Affection. Deep fondness.</p>
+  <nav aria-label="Footer navigation">
+    <ul class="footer-nav">
+      <li><a href="journey.html">Journey</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="village.html">Village</a></li>
+    </ul>
+  </nav>
+  <p class="footer-disclaimer">
+    Olavu is a wellness and educational companion. It does not provide medical advice or assess clinical risk.
+    Always consult your personal medical care team for any health concerns.
+    Crisis support: PSI Helpline 1-800-944-4773 · 988 Suicide &amp; Crisis Lifeline.
+  </p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../js/shared.js"></script>
+<script>
+  function toggleLibrary(id, btn) {
+    const body = document.getElementById(id);
+    const isOpen = body.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen);
+    const arrow = btn.querySelector('span');
+    const text = btn.childNodes[0];
+    text.textContent = isOpen ? 'Close ' : 'Read more ';
+    if (arrow) arrow.textContent = isOpen ? '▲' : '▼';
+  }
+
+  function filterLibrary(cat, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.library-card').forEach(card => {
+      if (cat === 'all' || card.dataset.category === cat) {
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script>
+</body>
+</html>

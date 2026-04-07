@@ -1,0 +1,103 @@
+/* ═══════════════════════════════════════════════
+   OLAVU — Resources Page Styles
+   ═══════════════════════════════════════════════ */
+
+.resources-section { background: var(--cream); padding: 3rem 2rem 5rem; }
+
+.resource-category { margin-bottom: 3rem; }
+
+.resource-category-header { margin-bottom: 1.2rem; }
+
+.resource-cat-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--deep-sage);
+  padding: 0.35rem 1rem;
+  background: rgba(77,122,98,0.12);
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.crisis-label {
+  color: var(--rust);
+  background: rgba(168,84,50,0.12);
+}
+
+.resources-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.resource-card {
+  background: white;
+  border: 1px solid var(--sand);
+  border-radius: var(--radius);
+  padding: 1.6rem;
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+}
+.resource-card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-3px);
+  border-color: var(--blush);
+}
+
+.crisis-card {
+  border-left: 3px solid var(--terracotta);
+}
+.crisis-card:hover { border-left-color: var(--rust); }
+
+.resource-type {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  color: var(--sage);
+  margin-bottom: 0.5rem;
+}
+
+.resource-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--deep-slate);
+  margin-bottom: 0.5rem;
+  line-height: 1.35;
+}
+
+.resource-card p {
+  font-size: 0.87rem;
+  color: var(--slate);
+  line-height: 1.62;
+  margin-bottom: 0.8rem;
+  flex: 1;
+}
+
+.resource-contact {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--terracotta);
+  margin-bottom: 0.5rem;
+  font-family: var(--font-serif);
+}
+
+.resource-link-label {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--terracotta);
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: auto;
+}
+.resource-link-label::after { content: '→'; }
+
+@media (max-width: 600px) {
+  .resources-grid { grid-template-columns: 1fr; }
+}
